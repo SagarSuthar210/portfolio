@@ -75,42 +75,6 @@ export const projectsData = [
     githubUrl: null,
   },
   {
-    id: "the-nyc-fashion",
-    title: "The NYC Fashion",
-    category: "Frontend & Web",
-    tagline: "Luxury haute couture digital storefront and bespoke VIP fitting suite tailored for high-end fashion clientele.",
-    description: "A high-end editorial digital storefront and bespoke shopping experience engineered for The NYC Fashion (SoHo, New York). Features micro-batch collection showcases, curated seasonal lines, interactive VIP fitting suite reservation flows, boutique flagship locators across NYC, and an interactive personal 'Fitting Bag' styling curator.",
-    thumbnail: "./projects/thenycfashion.png",
-    tags: ["React", "Luxury UI/UX", "Tailwind CSS", "Editorial Design", "E-Commerce", "Responsive Web"],
-    features: [
-      "Editorial-grade high-fashion visual design with bespoke typography & micro-interactions",
-      "Interactive VIP fitting suite reservation & private styling tier consultation booking",
-      "Curated micro-batch collection explorer with localized SoHo flagship and boutique guides",
-      "Integrated 'Fitting Bag' wardrobe planner for private showroom fittings"
-    ],
-    liveUrl: "https://thenycfashion.surge.sh/",
-    linkLabel: "Visit Live Website",
-    githubUrl: null,
-  },
-  {
-    id: "south-chicago-buffet",
-    title: "South Chicago Buffet",
-    category: "Frontend & Web",
-    tagline: "High-conversion digital storefront and interactive menu experience for Chicagoland's premier all-you-can-eat gastronomy restaurant.",
-    description: "A modern, highly responsive restaurant web application engineered for South Chicago Buffet (Burbank, IL). Features dynamic navigation across 120+ culinary items and food stations (Texas BBQ, Carved Prime Rib, Alaskan Snow Crab, Asian Wok, Artisan Desserts), an interactive 'My Plate' selection experience, table reservation workflows, and branch location guides.",
-    thumbnail: "./projects/southchicagobuffet.png",
-    tags: ["React", "Tailwind CSS", "Modern UI/UX", "Interactive Menu", "Responsive Web Design"],
-    features: [
-      "Dynamic station-by-station culinary exploration with 120+ items",
-      "Interactive 'My Plate' dish curator and feast planning tool",
-      "Streamlined table reservation & visit planning flows for Burbank/Chicago branches",
-      "High-conversion mobile-first performance and responsive gastronomy visual aesthetic"
-    ],
-    liveUrl: "https://southchicagobuffet.surge.sh/",
-    linkLabel: "Visit Live Website",
-    githubUrl: null,
-  },
-  {
     id: "neoeternal",
     title: "NeoEternal",
     category: "Game Dev & 3D",
@@ -198,6 +162,42 @@ export const projectsData = [
     ],
     liveUrl: "https://standing-neighbor-7b2.notion.site/Game-projects-2cf612181d6180eb86facaa7c7af7e7e?pvs=74",
     linkLabel: "View Notion Case Study",
+    githubUrl: null,
+  },
+  {
+    id: "the-nyc-fashion",
+    title: "The NYC Fashion",
+    category: "Frontend & Web",
+    tagline: "Luxury haute couture digital storefront and bespoke VIP fitting suite tailored for high-end fashion clientele.",
+    description: "A high-end editorial digital storefront and bespoke shopping experience engineered for The NYC Fashion (SoHo, New York). Features micro-batch collection showcases, curated seasonal lines, interactive VIP fitting suite reservation flows, boutique flagship locators across NYC, and an interactive personal 'Fitting Bag' styling curator.",
+    thumbnail: "./projects/thenycfashion.png",
+    tags: ["React", "Luxury UI/UX", "Tailwind CSS", "Editorial Design", "E-Commerce", "Responsive Web"],
+    features: [
+      "Editorial-grade high-fashion visual design with bespoke typography & micro-interactions",
+      "Interactive VIP fitting suite reservation & private styling tier consultation booking",
+      "Curated micro-batch collection explorer with localized SoHo flagship and boutique guides",
+      "Integrated 'Fitting Bag' wardrobe planner for private showroom fittings"
+    ],
+    liveUrl: "https://thenycfashion.surge.sh/",
+    linkLabel: "Visit Live Website",
+    githubUrl: null,
+  },
+  {
+    id: "south-chicago-buffet",
+    title: "South Chicago Buffet",
+    category: "Frontend & Web",
+    tagline: "High-conversion digital storefront and interactive menu experience for Chicagoland's premier all-you-can-eat gastronomy restaurant.",
+    description: "A modern, highly responsive restaurant web application engineered for South Chicago Buffet (Burbank, IL). Features dynamic navigation across 120+ culinary items and food stations (Texas BBQ, Carved Prime Rib, Alaskan Snow Crab, Asian Wok, Artisan Desserts), an interactive 'My Plate' selection experience, table reservation workflows, and branch location guides.",
+    thumbnail: "./projects/southchicagobuffet.png",
+    tags: ["React", "Tailwind CSS", "Modern UI/UX", "Interactive Menu", "Responsive Web Design"],
+    features: [
+      "Dynamic station-by-station culinary exploration with 120+ items",
+      "Interactive 'My Plate' dish curator and feast planning tool",
+      "Streamlined table reservation & visit planning flows for Burbank/Chicago branches",
+      "High-conversion mobile-first performance and responsive gastronomy visual aesthetic"
+    ],
+    liveUrl: "https://southchicagobuffet.surge.sh/",
+    linkLabel: "Visit Live Website",
     githubUrl: null,
   }
 ];
